@@ -5,10 +5,10 @@ int main()
 {
 	int N;
 	cin>>N;
-	//╣Jиьнtк║,нtнt▒oе┐
+	//щБЗхИ░ш▓ачЪД,ш▓аш▓ах╛Чцнг
 	if(N<0) N=-N;
 	int ans=0;
-	while(N>0){//нще╓кk
+	while(N>0){//хЙЭчЪоц│Х
 		ans=N%10;
 		N=N/10;
 	}
